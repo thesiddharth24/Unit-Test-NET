@@ -1,0 +1,14 @@
+C:\Users\Siddharth Gupta\Desktop\UT\UnitTest01\UnitTest01\bin\Debug\net8.0\UnitTest01.exe
+C:\Users\Siddharth Gupta\Desktop\UT\UnitTest01\UnitTest01\bin\Debug\net8.0\UnitTest01.deps.json
+C:\Users\Siddharth Gupta\Desktop\UT\UnitTest01\UnitTest01\bin\Debug\net8.0\UnitTest01.runtimeconfig.json
+C:\Users\Siddharth Gupta\Desktop\UT\UnitTest01\UnitTest01\bin\Debug\net8.0\UnitTest01.dll
+C:\Users\Siddharth Gupta\Desktop\UT\UnitTest01\UnitTest01\bin\Debug\net8.0\UnitTest01.pdb
+C:\Users\Siddharth Gupta\Desktop\UT\UnitTest01\UnitTest01\obj\Debug\net8.0\UnitTest01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Siddharth Gupta\Desktop\UT\UnitTest01\UnitTest01\obj\Debug\net8.0\UnitTest01.AssemblyInfoInputs.cache
+C:\Users\Siddharth Gupta\Desktop\UT\UnitTest01\UnitTest01\obj\Debug\net8.0\UnitTest01.AssemblyInfo.cs
+C:\Users\Siddharth Gupta\Desktop\UT\UnitTest01\UnitTest01\obj\Debug\net8.0\UnitTest01.csproj.CoreCompileInputs.cache
+C:\Users\Siddharth Gupta\Desktop\UT\UnitTest01\UnitTest01\obj\Debug\net8.0\UnitTest01.dll
+C:\Users\Siddharth Gupta\Desktop\UT\UnitTest01\UnitTest01\obj\Debug\net8.0\refint\UnitTest01.dll
+C:\Users\Siddharth Gupta\Desktop\UT\UnitTest01\UnitTest01\obj\Debug\net8.0\UnitTest01.pdb
+C:\Users\Siddharth Gupta\Desktop\UT\UnitTest01\UnitTest01\obj\Debug\net8.0\UnitTest01.genruntimeconfig.cache
+C:\Users\Siddharth Gupta\Desktop\UT\UnitTest01\UnitTest01\obj\Debug\net8.0\ref\UnitTest01.dll

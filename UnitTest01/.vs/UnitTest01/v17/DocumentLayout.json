@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Siddharth Gupta\\Desktop\\UT\\UnitTest01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84D77CBB-225E-4C57-969B-DDBE9715E366}|UnitTest01\\UnitTest01.csproj|c:\\users\\siddharth gupta\\desktop\\ut\\unittest01\\unittest01\\test\\worldsdumbestfunctiontest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D77CBB-225E-4C57-969B-DDBE9715E366}|UnitTest01\\UnitTest01.csproj|solutionrelative:unittest01\\test\\worldsdumbestfunctiontest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D77CBB-225E-4C57-969B-DDBE9715E366}|UnitTest01\\UnitTest01.csproj|c:\\users\\siddharth gupta\\desktop\\ut\\unittest01\\unittest01\\worldsdumbestfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D77CBB-225E-4C57-969B-DDBE9715E366}|UnitTest01\\UnitTest01.csproj|solutionrelative:unittest01\\worldsdumbestfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D77CBB-225E-4C57-969B-DDBE9715E366}|UnitTest01\\UnitTest01.csproj|c:\\users\\siddharth gupta\\desktop\\ut\\unittest01\\unittest01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D77CBB-225E-4C57-969B-DDBE9715E366}|UnitTest01\\UnitTest01.csproj|solutionrelative:unittest01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WorldsDumbestFunctionTest.cs",
+              "DocumentMoniker": "C:\\Users\\Siddharth Gupta\\Desktop\\UT\\UnitTest01\\UnitTest01\\Test\\WorldsDumbestFunctionTest.cs",
+              "RelativeDocumentMoniker": "UnitTest01\\Test\\WorldsDumbestFunctionTest.cs",
+              "ToolTip": "C:\\Users\\Siddharth Gupta\\Desktop\\UT\\UnitTest01\\UnitTest01\\Test\\WorldsDumbestFunctionTest.cs",
+              "RelativeToolTip": "UnitTest01\\Test\\WorldsDumbestFunctionTest.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T18:32:58.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WorldsDumbestFunction.cs",
+              "DocumentMoniker": "C:\\Users\\Siddharth Gupta\\Desktop\\UT\\UnitTest01\\UnitTest01\\WorldsDumbestFunction.cs",
+              "RelativeDocumentMoniker": "UnitTest01\\WorldsDumbestFunction.cs",
+              "ToolTip": "C:\\Users\\Siddharth Gupta\\Desktop\\UT\\UnitTest01\\UnitTest01\\WorldsDumbestFunction.cs",
+              "RelativeToolTip": "UnitTest01\\WorldsDumbestFunction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T18:31:24.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Siddharth Gupta\\Desktop\\UT\\UnitTest01\\UnitTest01\\Program.cs",
+              "RelativeDocumentMoniker": "UnitTest01\\Program.cs",
+              "ToolTip": "C:\\Users\\Siddharth Gupta\\Desktop\\UT\\UnitTest01\\UnitTest01\\Program.cs",
+              "RelativeToolTip": "UnitTest01\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T18:27:59.39Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
